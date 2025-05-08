@@ -1,6 +1,9 @@
 # Installation on Laravel Cloud
 
-Laravel Cloud is the easiest method to deploy ISCPP.
+
+Laravel Cloud is the easiest and recommended method to deploy ISCPP.
+
+You dont need a production plan, the developer free plan is all you need and it will costs you proably less then 10 dollars a month to host ISCPP.
 
 1. Create or login to your account on github.com and Fork this repository. (The fork is currently needed, because Laravel Cloud can only use own repositories)
 2. Create or login to cloud.laravel.com
@@ -14,6 +17,8 @@ npm install
 npm run build
 ```
 8. Done - Check Settings > Domains for access
+
+
 
 > I am currently not able to host instances for you, i will investigate that in the future.
 
