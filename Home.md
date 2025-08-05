@@ -20,5 +20,10 @@ This project is a personal endeavor, and while I strive to ensure the applicatio
 
 ... and a lot of plans 
 
+# Need Help - Sure
+
+Join the really new discord server.
+
+https://discord.gg/GqTMtdMY
 
 
