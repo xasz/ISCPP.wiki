@@ -17,6 +17,7 @@ This project is a personal endeavor, and while I strive to ensure the applicatio
 - NinjaOne Integration (soon)
 - Halo Billing Integration
 - Sending alerts as wehooks
+- Auto Acknowledge Alerts in Sophos Central
 
 ... and a lot of plans 
 
